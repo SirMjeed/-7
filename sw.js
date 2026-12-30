@@ -1,4 +1,4 @@
-const C='diwaniya-v27';
+const C='diwaniya-v28';
 const ASSETS=[
   './','manifest.webmanifest','icon-192.png','icon-512.png',
   'mafia.js','mazad.js','jarima.js','report.js','lobby.js','images/jarima-map.webp',
